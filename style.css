@@ -1,0 +1,140 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main Container */
+.todo-container {
+    background: #ffffff;
+    width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input group */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Buttons */
+button {
+    background: #667eea;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #5563c1;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+li {
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+    
+}
+li span {
+    flex: 1;                 /* Takes available space */
+    cursor: pointer;
+    font-size: 15px;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Count */
+.count {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+#greeting {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #667eea;
+    margin-bottom: 8px;
+}
+
+
+/* 🔹 Media Query for Tablets */
+@media (max-width: 768px) {
+    .todo-container {
+        width: 90%;
+    }
+}
+
+/* 🔹 Media Query for Mobile */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 18px;
+    }
+
+    button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    input {
+        font-size: 13px;
+    }
+}
